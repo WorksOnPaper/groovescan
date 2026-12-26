@@ -1,0 +1,19 @@
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+build/
+dist/
+# recordings and results stay out of the repository: they are large, may hold other people's music and phone metadata
+*.mov
+*.MOV
+*.mp4
+*.wav
+*.flac
+*.mp3
+*.npz
+*.npy
+*.raw
+*-sound/
+*-check/
+/compare/
