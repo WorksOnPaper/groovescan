@@ -13,7 +13,7 @@ Based on Matt Beton's idea and way of filming, described in [Vinyl reconstructio
 You need Python 3.11+, [ffmpeg](https://ffmpeg.org) (with `ffprobe`) on the PATH, and an x86-64 processor with AVX2 (most PCs since 2013). ARM, including Apple Silicon, is not supported.
 
 ```
-git clone <this repository>
+git clone https://github.com/WorksOnPaper/groovescan.git
 cd groovescan
 python -m venv .venv
 .venv\Scripts\activate          # Linux: source .venv/bin/activate
